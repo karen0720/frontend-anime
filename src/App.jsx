@@ -658,15 +658,17 @@ function App() {
             BIENVENIDO A ANIME STORE
           </p>
 
-          <h1>
-            Encuentra tu
-            <span> personaje favorito</span>
-          </h1>
+<h1>
+  Wuakypandy
+  <span> Store</span>
+</h1>
 
-          <p className="hero-description">
-            Descubre figuras, coleccionables y productos inspirados
-            en los mejores animes.
-          </p>
+<p className="hero-subtitle">✦ Tienda de anime online ✦</p>
+
+<p className="hero-description">
+  Descubre figuras, coleccionables y productos inspirados
+  en los mejores animes.
+</p>
 
           <button
             className="hero-button"

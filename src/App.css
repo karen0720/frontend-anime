@@ -785,6 +785,19 @@ footer span {
   font-size: 13px;
 }
 
+.hero-subtitle {
+  margin: 14px 0 18px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #ff3b98;
+  text-shadow:
+    0 0 8px rgba(255, 59, 152, 0.7),
+    0 0 18px rgba(139, 92, 246, 0.45);
+}
+
 /* =========================
    RESPONSIVE
 ========================= */
@@ -843,4 +856,5 @@ footer span {
   .product-image-container {
     height: 300px;
   }
+  
 }
